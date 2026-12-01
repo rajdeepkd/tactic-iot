@@ -125,4 +125,6 @@ separately under its own license (see the Data Descriptor).
 ## Citation
 
 If you use this code or the TACTIC-IoT dataset, please cite the accompanying Data
-Descriptor. A `CITATION` entry will be added here on publication.
+Descriptor.
+
+Dutta, R. K., Chhetry, B., Matam, R., & Barbhuiya, F. A. (2026). TACTIC-IoT: A multimodal cybersecurity dataset for IoT intrusion detection (Version 1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.24549008
